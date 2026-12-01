@@ -1,0 +1,35 @@
+{
+  "appId": "com.wino.desktop",
+  "productName": "Wino",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "dist-electron/**/*",
+    "public/**/*",
+    "build/**/*",
+    "!public/NOVA-Desktop-Buddy.zip"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "icon": "build/icon.ico",
+    "artifactName": "${productName} Setup.exe"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Wino",
+    "uninstallDisplayName": "Wino",
+    "runAfterFinish": true
+  }
+}
